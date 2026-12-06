@@ -1,21 +1,21 @@
 {
   "observations": {
     "a2a-repo": {
-      "contentHash": "f9a37dc60ff5154844fca8d9e784edff9643478d419bc0022a5db049c195f551",
+      "contentHash": "a9b707836fe2c5196cba65d4e874a2b3e83095545175a81d84601d8dfcd61858",
       "entityId": "protocol-a2a",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"935bfcc48f48742c35758ce376461c85d190b26fed1fa4c86cd565b08c1ee394\"",
-          "lastModified": "Sat, 05 Dec 2026 20:27:42 GMT",
+          "etag": "\"e991d1e925f68f370618bfc1ef73996e5bd3ff63bfdaf8252e08329449783944\"",
+          "lastModified": "Sun, 06 Dec 2026 05:08:21 GMT",
           "resolvedUrl": "https://api.github.com/repos/a2aproject/A2A",
           "status": 200,
           "url": "https://api.github.com/repos/a2aproject/A2A"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"3a1d8a3a905bbb4848f5fc7fd396188f27a3951ec504662c8598345a222f247c\"",
+          "etag": "\"063de326717a6f7f61a934c61d70f192ee5f08b54d6c69da5c5391d3e7bbde11\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/a2aproject/A2A/releases?per_page=10",
           "status": 200,
@@ -23,8 +23,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"f390f393c6f9cb8e630d15136d113c8fe7ef96de4f56aafc5161dde57d5704f1\"",
-          "lastModified": "Sat, 05 Dec 2026 20:27:42 GMT",
+          "etag": "\"20f22e1943a6758e813e8574bc77c103d671f3d4ecedabd0f86ba178bab5a642\"",
+          "lastModified": "Sun, 06 Dec 2026 05:08:21 GMT",
           "resolvedUrl": "https://api.github.com/repos/a2aproject/A2A/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/a2aproject/A2A/tags?per_page=10"
@@ -34,9 +34,9 @@
       "status": "ok"
     },
     "acp-commerce-spec": {
-      "contentHash": "eb685f11dbd2c4171798a6024af0cbece97c1f5b425da22e2c84763012dc5bf9",
+      "contentHash": "c6081c6efecc1b5787db545da47a041492a9221e4304028ad85f2800c8bc546a",
       "entityId": "protocol-acp-commerce",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
@@ -51,21 +51,21 @@
       "status": "ok"
     },
     "ag-ui-repo": {
-      "contentHash": "d36009442b7f691ff67ce12b878ceaff28034b89a1561c1eae4e3ad72568f918",
+      "contentHash": "dd1fbdf75a946bf16fb1b503afde7955b0bca845f4d95b923501dcd3ab745e63",
       "entityId": "protocol-ag-ui",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"975f6516f78b52b904d40638748f019d1bd0d6efd74f258cc9e8ca312ae37f36\"",
-          "lastModified": "Sat, 05 Dec 2026 20:31:11 GMT",
+          "etag": "\"c2d3be91a15de623b6b241d31f6845b08cabde7a7418ad107e756ab2925a7a63\"",
+          "lastModified": "Sun, 06 Dec 2026 07:33:27 GMT",
           "resolvedUrl": "https://api.github.com/repos/ag-ui-protocol/ag-ui",
           "status": 200,
           "url": "https://api.github.com/repos/ag-ui-protocol/ag-ui"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"ba5c909cf9f5fd4907be83d8b97e423d8a475b7eba6418036dc2b624de1dbc68\"",
+          "etag": "\"95c4ae9530f943d5ee0d9cb517c34664fe468bdad1ecdef0103368bb108a3de8\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/ag-ui-protocol/ag-ui/releases?per_page=10",
           "status": 200,
@@ -73,8 +73,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"65b871cace8339b44d4b34525167cb90bc2ab264cbbce4eb04669e6e57d9f1f1\"",
-          "lastModified": "Sat, 05 Dec 2026 20:31:11 GMT",
+          "etag": "\"c0ceb15f779135cea3636ff8f8426633295d5e43e1e881733d3d277d03ec7e5b\"",
+          "lastModified": "Sun, 06 Dec 2026 07:33:27 GMT",
           "resolvedUrl": "https://api.github.com/repos/ag-ui-protocol/ag-ui/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/ag-ui-protocol/ag-ui/tags?per_page=10"
@@ -117,9 +117,9 @@
       "status": "ok"
     },
     "anthropic-models": {
-      "contentHash": "40a504fe47c071bd3cd85efa0a1ebf98593067cb0674acba1dec05a4ab0d5053",
+      "contentHash": "2bc7c0765862b1b1cadafaa9addd61361cd1f3f81544646da73bb22647be6839",
       "entityId": "provider-anthropic",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
@@ -151,13 +151,13 @@
       "status": "ok"
     },
     "ap2-repo": {
-      "contentHash": "7efa0525e4b16388fcd4deaf8a1106f6cfae21a00edbe25535a6746e01bc3428",
+      "contentHash": "a28812b12acb2ecfc8dc58f2ecb1ae4a13d3d846d41cd9f7e2d709942c06ca2f",
       "entityId": "protocol-ap2",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"c3e7c16abd395c143dff5c28505beaa946ca68b765fe48347b944080ea4029d6\"",
+          "etag": "\"72983b728fc213cf0ff12468cb25431b08d8862cd0dd4e7e89a09c70f88b55e8\"",
           "lastModified": "Sat, 05 Dec 2026 18:30:28 GMT",
           "resolvedUrl": "https://api.github.com/repos/google-agentic-commerce/AP2",
           "status": 200,
@@ -165,7 +165,7 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"2cf8e79cb4c04b03b8a2037d0709aa8ae867f3d17f8356006560d0c38876bdca\"",
+          "etag": "\"90fbac9de276b0521a7988d63d643fbd19aea2fe3b93e1c858f38a25651ec675\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/google-agentic-commerce/AP2/releases?per_page=10",
           "status": 200,
@@ -173,7 +173,7 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"a8549ebcc4b48b46bf85a3e8ec2f2557f2a0eef517081fc603c007bd983ed0c3\"",
+          "etag": "\"7efcefc889c6632a3c2f16f1e513eaf17dcbcf393d8db92f7f691ded6248ca9a\"",
           "lastModified": "Sat, 05 Dec 2026 18:30:28 GMT",
           "resolvedUrl": "https://api.github.com/repos/google-agentic-commerce/AP2/tags?per_page=10",
           "status": 200,
@@ -184,9 +184,9 @@
       "status": "ok"
     },
     "arxiv-agentic-finance": {
-      "contentHash": "59d9a13aa483c4b124cdad0050feb73dac868bd958375e676b88e26342f81c27",
+      "contentHash": "6f6202ba25e7d608b2e0a440998e986ce548096097c1040986a5fb0b65061a0c",
       "entityId": "research-arxiv",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/atom+xml; charset=utf-8",
@@ -201,21 +201,21 @@
       "status": "ok"
     },
     "autogen-repo": {
-      "contentHash": "7297f66c25f44b070e23f54d2588eaa7c81bc8ea7e41f6cea28028a6040c713c",
+      "contentHash": "f0040a7952cbd68963abeeb2de9c0d69673316b78b14d798ec83adedb222faa9",
       "entityId": "runtime-autogen",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"5f503f596bc4e9575a3b0e98d9a2f7ed4481706327b64396e99935560e8ca457\"",
-          "lastModified": "Sat, 05 Dec 2026 17:20:57 GMT",
+          "etag": "\"024833483cb623a063e9bf3d320672be05b2e4b2762aacc92f8de563ef180adc\"",
+          "lastModified": "Sun, 06 Dec 2026 04:17:40 GMT",
           "resolvedUrl": "https://api.github.com/repos/microsoft/autogen",
           "status": 200,
           "url": "https://api.github.com/repos/microsoft/autogen"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"5ebcc7a93007e6df6906d1f31754485dcc9b34fdbb82978edc20a5a6fe18b3fe\"",
+          "etag": "\"ca4d3e48ea9df6042e4607862646a974d0abcedece1297af00e7501ff6f5cfe1\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/microsoft/autogen/releases?per_page=10",
           "status": 200,
@@ -223,8 +223,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"88eeb4991f879bc7b9f6aab66902ee0babc54e33c4f50f7338c9270b0c205abb\"",
-          "lastModified": "Sat, 05 Dec 2026 17:20:57 GMT",
+          "etag": "\"ffa6481b366d925a17ef9ac4242b91dc60d9ef373331e203dcbc1eab549f3015\"",
+          "lastModified": "Sun, 06 Dec 2026 04:17:40 GMT",
           "resolvedUrl": "https://api.github.com/repos/microsoft/autogen/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/microsoft/autogen/tags?per_page=10"
@@ -336,21 +336,21 @@
       "status": "ok"
     },
     "crewai-repo": {
-      "contentHash": "8a298d0cdd1a16acafdaddf46203ab7feaddaeea886edf163b9df82df0d8aff5",
+      "contentHash": "77721b704b27b0457cb09e5de9eb91ece13699e0306eddeb76f98f3e34cdc49c",
       "entityId": "runtime-crewai",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"ad38c02482824cfda2f3bf02c47dbb8d831fe33dcedbba1df3e69f855a05d2dc\"",
-          "lastModified": "Sat, 05 Dec 2026 19:58:12 GMT",
+          "etag": "\"e737d5705e33c1940ea2fc757b7e6c8709d4672c1cbbc80dedc7bd9b5d196800\"",
+          "lastModified": "Sun, 06 Dec 2026 06:01:23 GMT",
           "resolvedUrl": "https://api.github.com/repos/crewAIInc/crewAI",
           "status": 200,
           "url": "https://api.github.com/repos/crewAIInc/crewAI"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"472e165e83e61bbd9be536ed6bd640abcd6aa39356697d8bf74b7841dc775930\"",
+          "etag": "\"e521853616f5222478ea20e27e0059315b2d19e038fdd904af4d74339ca35ed5\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/crewAIInc/crewAI/releases?per_page=10",
           "status": 200,
@@ -358,8 +358,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"862a47f7bb2f3bff436cd9e29ea1ffc9230f292ca681d849c720687d323b6291\"",
-          "lastModified": "Sat, 05 Dec 2026 19:58:12 GMT",
+          "etag": "\"b83f805c834b6753e95de8c7673f83777b142d06560894bb7de9178323d0cd82\"",
+          "lastModified": "Sun, 06 Dec 2026 06:01:23 GMT",
           "resolvedUrl": "https://api.github.com/repos/crewAIInc/crewAI/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/crewAIInc/crewAI/tags?per_page=10"
@@ -369,9 +369,9 @@
       "status": "ok"
     },
     "eba-publications": {
-      "contentHash": "06f6589c3326641ac8523211145deda7f28b7773bcec56bed403c2ced20ec031",
+      "contentHash": "0e246bdb7c68146ed3c9946b074499bab420eb0c7531c2a9af038955738c5b62",
       "entityId": "regulator-eba",
-      "observedAt": "2026-12-05T07:55:13Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
@@ -403,9 +403,9 @@
       "status": "ok"
     },
     "emvco-specifications": {
-      "contentHash": "31f50d2a204a9020b2cfaa4fe3347f54b72c2270bcff488edd34eac367788657",
+      "contentHash": "4c1504be3bb9e8a5a3ea38fc3380c2f1ee45708c3ff4b0e9a61f6e1d2390751d",
       "entityId": "standard-emvco",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=UTF-8",
@@ -454,13 +454,13 @@
       "status": "ok"
     },
     "ethereum-specs": {
-      "contentHash": "3b5d1989ea4fe4ae5225413354a529053d00db68012ca5f7055083936e2c6649",
+      "contentHash": "ff177f16da78175b99dae8a3135cfda4f1136ef7d678bcd1c48d71e34abe01e2",
       "entityId": "chain-ethereum",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"120ecdc0fb0c8c87d88854af68c0258e246220ec0f31979ec5443269895f1556\"",
+          "etag": "\"5be541729178c46d388fbc0fbfafb82f30093f47dc65c20da4ab4fc2472dcb8a\"",
           "lastModified": "Fri, 04 Dec 2026 22:24:01 GMT",
           "resolvedUrl": "https://api.github.com/repos/ethereum/consensus-specs",
           "status": 200,
@@ -468,7 +468,7 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"77fdf81aa41ed72330ff0205d8835e82b7aebbca5000275fb3874d10553cc879\"",
+          "etag": "\"a2a4cc5718561ec0decd05141134cd8d487f640eaa2e71729f1fda34a1d9f9b5\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/ethereum/consensus-specs/releases?per_page=10",
           "status": 200,
@@ -476,7 +476,7 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"3543c4432514ec06d642e4586b13789f2617895318718eef13663e212a0a6c83\"",
+          "etag": "\"106cd844c654f1a017d126685bc3d750fb09e745c1f136d560ca913e5bd989da\"",
           "lastModified": "Fri, 04 Dec 2026 22:24:01 GMT",
           "resolvedUrl": "https://api.github.com/repos/ethereum/consensus-specs/tags?per_page=10",
           "status": 200,
@@ -500,14 +500,14 @@
       "status": "restricted"
     },
     "fca-ai": {
-      "contentHash": "9bfabee9f0d8316a166c650bde60a0120f706b1b48d818156da613a9a423a72d",
+      "contentHash": "55f252da377d55dc1ef100a0a88d80aaf3ed395d84c9291cad85e917a463cd7b",
       "entityId": "regulator-fca",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=UTF-8",
           "etag": "",
-          "lastModified": "Sat, 05 Dec 2026 19:22:47 GMT",
+          "lastModified": "Sun, 06 Dec 2026 07:39:54 GMT",
           "resolvedUrl": "https://www.fca.org.uk/firms/ai-financial-services",
           "status": 200,
           "url": "https://www.fca.org.uk/firms/ai-financial-services"
@@ -517,9 +517,9 @@
       "status": "ok"
     },
     "fed-innovation": {
-      "contentHash": "9774aecf0c4c08cb80c3a4d8e84f4dd4e124312356c43ad28e6f663ad7cacbc2",
+      "contentHash": "762b1ff7ec9eb632d452a34a1cd782fbadbc6b5bc80ee22152e55ea28b3f9417",
       "entityId": "regulator-fed",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html",
@@ -551,9 +551,9 @@
       "status": "ok"
     },
     "fido-specifications": {
-      "contentHash": "6e47ddfc5798189e9ae9c268b27e5efa15432c2db25e5c4afb5520ad851bd13d",
+      "contentHash": "9ade50e22e3bb8e7b87011fa740edc2d7a9ef2deeb8aa0c30a0a2c2034254e11",
       "entityId": "standard-fido",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=UTF-8",
@@ -568,9 +568,9 @@
       "status": "ok"
     },
     "fsb-publications": {
-      "contentHash": "0446f1daf0b8b0e5d24547732dc86f77480df5bc414753176f39ae997b4e7872",
+      "contentHash": "c48d8e172f3f6566b7c96a73ac38a661e2265d24b791371b10a2b5aa998039bb",
       "entityId": "regulator-fsb",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=UTF-8",
@@ -585,21 +585,21 @@
       "status": "ok"
     },
     "google-adk-repo": {
-      "contentHash": "1854a2a209fabf60acf266a3507cbdfc6f6e6224ecebefee6c8667a734cb6a20",
+      "contentHash": "bd91cc2d803dafd9fb34e7105c76cc83482935dadd19af85e7e79282a1156751",
       "entityId": "runtime-google-adk",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"075a083a059efa22e3d98ff1d8263a6b0c8eec39db50d3fbd9da9a5e4e45ec5a\"",
-          "lastModified": "Sat, 05 Dec 2026 20:26:34 GMT",
+          "etag": "\"21388f4da061d6797521f98578367e031dbfffa3b4f92eb28fd4ebf9bd511cee\"",
+          "lastModified": "Sun, 06 Dec 2026 04:33:28 GMT",
           "resolvedUrl": "https://api.github.com/repos/google/adk-python",
           "status": 200,
           "url": "https://api.github.com/repos/google/adk-python"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"60e76eae324cd55717d4f44b2ed23a894fb25d713683747435df1f4f0d450a90\"",
+          "etag": "\"d9c21ceb074daa6fee24344e3f7402b5314ac0e2e6833dc0acf19e6e5b196d48\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/google/adk-python/releases?per_page=10",
           "status": 200,
@@ -607,8 +607,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"b1a3be3223553865bd041bdcc9eed8fef6ba4a6fcf258a02329b18c0fc54d37b\"",
-          "lastModified": "Sat, 05 Dec 2026 20:26:34 GMT",
+          "etag": "\"857b23d67228961d41eadd650bd744e98573c5567b889682035d0e36fda32afc\"",
+          "lastModified": "Sun, 06 Dec 2026 04:33:28 GMT",
           "resolvedUrl": "https://api.github.com/repos/google/adk-python/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/google/adk-python/tags?per_page=10"
@@ -618,14 +618,14 @@
       "status": "ok"
     },
     "google-models": {
-      "contentHash": "63434a2f5cf3ecb2249e0f6b52f9eb82805a9245bd9752082d6e0469d1614277",
+      "contentHash": "7767933e428075cc35dbce98d4f5571acf14de328e9a8aed07f1dd7f8ef88bc8",
       "entityId": "provider-google",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
           "etag": "",
-          "lastModified": "Fri, 04 Dec 2026 00:43:57 GMT",
+          "lastModified": "Sat, 05 Dec 2026 00:48:06 GMT",
           "resolvedUrl": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/google-models",
           "status": 200,
           "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models"
@@ -635,9 +635,9 @@
       "status": "ok"
     },
     "google-release-notes": {
-      "contentHash": "fb79f6dc3a3cbb5234e13d933994deda1fe6569c3e2371300fc5c39f11a228e0",
+      "contentHash": "db68889e7ce263f1046714c581d345e7eaf5e8af674cf6b187f77201437cc3ad",
       "entityId": "provider-google",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
@@ -652,9 +652,9 @@
       "status": "ok"
     },
     "ietf-oauth-documents": {
-      "contentHash": "87a14b89b34e82a0a01cdfd92a7286b7aac1b303dd965e306b1b52cc3be410ee",
+      "contentHash": "da5271d4728ae49bd4f3514f8f948ab0ed1687605d996f4ece5ff60fea1215b2",
       "entityId": "standard-oauth",
-      "observedAt": "2026-12-05T07:55:13Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
@@ -669,9 +669,9 @@
       "status": "ok"
     },
     "iosco-publications": {
-      "contentHash": "0ee772ea77d832964cdd46dd8acb7582bc625a393b243a74615c3cf247e65bf2",
+      "contentHash": "85f075e1b2502ca3567babfc541d66295312d3fb2f4424556f61552141177edf",
       "entityId": "regulator-iosco",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html;charset=UTF-8",
@@ -699,21 +699,21 @@
       "status": "restricted"
     },
     "langgraph-repo": {
-      "contentHash": "d69d2580a5253063a45ac07b2b6dd8a0b7817b5b467e12fa8877447f7dd26a22",
+      "contentHash": "d3c07915b3af322735b8bcbc0535792ac3d6eb4a6a3362d5b325aff60021825a",
       "entityId": "runtime-langgraph",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"10dd295f44af5ef2cbfa5ff4153249267f93ff918dc8c0bd56ca5bedb2072ec8\"",
-          "lastModified": "Sat, 05 Dec 2026 18:47:02 GMT",
+          "etag": "\"21f48b133437d698df5a5771e48fb70f2b3ad11b08350804ebaa7333f643c5f6\"",
+          "lastModified": "Sun, 06 Dec 2026 07:22:45 GMT",
           "resolvedUrl": "https://api.github.com/repos/langchain-ai/langgraph",
           "status": 200,
           "url": "https://api.github.com/repos/langchain-ai/langgraph"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"2e56b7307c3ee3ee5467bf1c800e04a297011f4197674958e87486df34f6bb29\"",
+          "etag": "\"a457ea702d84baeb7d8a01166fa1d87dfd82b5a779fc8b5ae83d89e9d454aacf\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/langchain-ai/langgraph/releases?per_page=10",
           "status": 200,
@@ -721,8 +721,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"115abf1fadffa6be85de72159c219a70f854ddfc7812108255e2e72f8c5293d3\"",
-          "lastModified": "Sat, 05 Dec 2026 18:47:02 GMT",
+          "etag": "\"246423128c989c70a92c9d44beada074edef4a3b4ba278be29d96a33a090f9f2\"",
+          "lastModified": "Sun, 06 Dec 2026 07:22:45 GMT",
           "resolvedUrl": "https://api.github.com/repos/langchain-ai/langgraph/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/langchain-ai/langgraph/tags?per_page=10"
@@ -732,42 +732,17 @@
       "status": "ok"
     },
     "llamaindex-repo": {
-      "contentHash": "8afb53a5f1132b55d4ef3da2cbd3476d350071d3a1e205d53d71458303b9c261",
       "entityId": "runtime-llamaindex",
-      "observedAt": "2026-12-05T20:34:51Z",
-      "responses": [
-        {
-          "contentType": "application/json; charset=utf-8",
-          "etag": "\"5b0a6ccd4c8823029c7eed40bc09ae67d7206733c9bac73917935c36a4905805\"",
-          "lastModified": "Sat, 05 Dec 2026 20:06:08 GMT",
-          "resolvedUrl": "https://api.github.com/repos/run-llama/llama_index",
-          "status": 200,
-          "url": "https://api.github.com/repos/run-llama/llama_index"
-        },
-        {
-          "contentType": "application/json; charset=utf-8",
-          "etag": "\"370e6f3e6ae8fededeac46367accf9bf64ccfe6e782e36cbb35a6b1fff3cce9f\"",
-          "lastModified": "",
-          "resolvedUrl": "https://api.github.com/repos/run-llama/llama_index/releases?per_page=10",
-          "status": 200,
-          "url": "https://api.github.com/repos/run-llama/llama_index/releases?per_page=10"
-        },
-        {
-          "contentType": "application/json; charset=utf-8",
-          "etag": "\"a7561a19268aca414b90d7816f88543f36e964c19c059d94eb92d7b64796b76c\"",
-          "lastModified": "Sat, 05 Dec 2026 20:06:08 GMT",
-          "resolvedUrl": "https://api.github.com/repos/run-llama/llama_index/tags?per_page=10",
-          "status": 200,
-          "url": "https://api.github.com/repos/run-llama/llama_index/tags?per_page=10"
-        }
-      ],
+      "error": "HTTP Error 502: Bad Gateway",
+      "errorType": "HTTPError",
+      "observedAt": "2026-12-06T07:40:40Z",
       "sourceId": "llamaindex-repo",
-      "status": "ok"
+      "status": "error"
     },
     "mas-regulation": {
-      "contentHash": "ef25cdf829f04373a650db11da2ca870ad92d8fc0fd31ca44081acca15c883d1",
+      "contentHash": "0f025a4166310038282538b1eaf4e236d0c6427b6587c96fa250a84a4389bad8",
       "entityId": "regulator-mas",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html",
@@ -795,21 +770,21 @@
       "status": "restricted"
     },
     "mcp-repo": {
-      "contentHash": "759249e11039bad94273f37e6a6cecaecdc91e81799445172d8dbae84f9f67e3",
+      "contentHash": "f2e22205de0b8acc199e1d6f444e94903467fcca9616cbaae70aa51297cd42bc",
       "entityId": "protocol-mcp",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"90bbc3925a89aa43ba5e70e33abbb694905e7b6f4a253322159abfdbe755fdda\"",
-          "lastModified": "Sat, 05 Dec 2026 13:51:38 GMT",
+          "etag": "\"9333cf6142e57ade6b4bc488f3b9cf871af1b93e064b5893c57c5e696d8473eb\"",
+          "lastModified": "Sat, 05 Dec 2026 23:58:20 GMT",
           "resolvedUrl": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol",
           "status": 200,
           "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"3b4a415c172037206ab4bebed0db0c1c77f249c3ff062c7d7f2fe236e3022587\"",
+          "etag": "\"67fe7d6efa4ef6203c892ec39810463981f26526caf68c56bf63f80198706fa6\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases?per_page=10",
           "status": 200,
@@ -817,8 +792,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"f49bdff344d6932a5c4b70adf21cde58ae7f17236dd089aa3fd7c96f02c011fd\"",
-          "lastModified": "Sat, 05 Dec 2026 13:51:38 GMT",
+          "etag": "\"aeb81ee6a266a1ef0ea1e07994691024702b0cbf1016872474a23748fca7ca42\"",
+          "lastModified": "Sat, 05 Dec 2026 23:58:20 GMT",
           "resolvedUrl": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/tags?per_page=10"
@@ -925,21 +900,21 @@
       "status": "restricted"
     },
     "openai-agents-repo": {
-      "contentHash": "e961fad71dce4477b06bdacc50e169d309c069c72c63f1bb6aac8dcb21b5407d",
+      "contentHash": "76b028e83cb9aa19a2bbfd316e8215fcecbf66b5d82401d8cc1eb9b8d4fed46f",
       "entityId": "runtime-openai-agents",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"d1fc8d673b332b0bb92c282d93ead173a3de6c9e264e8227fd925c41072feec8\"",
-          "lastModified": "Sat, 05 Dec 2026 19:32:29 GMT",
+          "etag": "\"7abd9c26cfb82933db7ab62a5a5af4643c5c1af09a972ded492d9676845605ba\"",
+          "lastModified": "Sat, 05 Dec 2026 23:14:32 GMT",
           "resolvedUrl": "https://api.github.com/repos/openai/openai-agents-python",
           "status": 200,
           "url": "https://api.github.com/repos/openai/openai-agents-python"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"b3d2fdbf9e489412750d0b10d5c170a5886ed3f665f2526c4b28999f6bd5bc29\"",
+          "etag": "\"dee7a9972f1f7c86f6bb72877e57463c41b73ae6a946f427d11bf8689163f61b\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/openai/openai-agents-python/releases?per_page=10",
           "status": 200,
@@ -947,8 +922,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"9bad6e8024a5dda59007b0478f45249c7904c81596f27e26e1bff284b91b8b18\"",
-          "lastModified": "Sat, 05 Dec 2026 19:32:29 GMT",
+          "etag": "\"0f4a8ad9e88aa512e9efc96f82ef9ac9bc10e8190a9d952b106a5e092b299713\"",
+          "lastModified": "Sat, 05 Dec 2026 23:14:32 GMT",
           "resolvedUrl": "https://api.github.com/repos/openai/openai-agents-python/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/openai/openai-agents-python/tags?per_page=10"
@@ -958,9 +933,9 @@
       "status": "ok"
     },
     "openai-models": {
-      "contentHash": "bc148543f9ec650c4702863b843282954c5a8cab5f3c63dcc9ca66dbd4ee7961",
+      "contentHash": "05d0fc15e92f81cb86b754e3c497c691e0dde7536f5d4036be3768df51d5c743",
       "entityId": "provider-openai",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html",
@@ -975,14 +950,14 @@
       "status": "ok"
     },
     "openai-release-notes": {
-      "contentHash": "f300ef83e63c57c63e0d5ce72854cc0a4187e2efb045040e2266991298cd4579",
+      "contentHash": "408ede5ef3e2c1d8fbd8d5a2cad6f6b18ca9aca322a8dc6edb8702576b9ce255",
       "entityId": "provider-openai",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
-          "etag": "\"3738de8417beed651925193f507c72ec\"",
-          "lastModified": "Sat, 05 Dec 2026 19:49:41 GMT",
+          "etag": "\"e34df15e517fe0f10aedb81e6ea38b9c\"",
+          "lastModified": "Sun, 06 Dec 2026 05:15:54 GMT",
           "resolvedUrl": "https://developers.openai.com/api/docs/changelog",
           "status": 200,
           "url": "https://developers.openai.com/api/docs/changelog"
@@ -992,9 +967,9 @@
       "status": "ok"
     },
     "openid-fapi": {
-      "contentHash": "6a301c06619ae0ed84eb7659770e7b678418a3082ea682ee1f3784858ee3a646",
+      "contentHash": "f70b654cb137a29a290b6dcc55e2a64c1871488e40e2e1e844e57b060aa4174f",
       "entityId": "standard-fapi",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=UTF-8",
@@ -1043,21 +1018,21 @@
       "status": "ok"
     },
     "pydantic-ai-repo": {
-      "contentHash": "ba3930de2aacc2d669bd2eb7968b9bcce8638e19c3fe1cd35db55383367d59c9",
+      "contentHash": "4a3df3f2ef184aad3288fd5c7638212d78c965f80926414089e052ebc8f57452",
       "entityId": "runtime-pydantic-ai",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"f7dc2893d06dc43e485d868019360ec7e42a589f48166cbebf0a5073e8f08720\"",
-          "lastModified": "Sat, 05 Dec 2026 13:20:29 GMT",
+          "etag": "\"79deedeeb8e767d023500c57e4eb6ca5b9b1ce3dcd13442c5a3ce07c353835d4\"",
+          "lastModified": "Sun, 06 Dec 2026 07:06:32 GMT",
           "resolvedUrl": "https://api.github.com/repos/pydantic/pydantic-ai",
           "status": 200,
           "url": "https://api.github.com/repos/pydantic/pydantic-ai"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"bf81ec55e55b288d36383bfec75e90aee77f51e5f59ac4cfeaaffd43e28846ed\"",
+          "etag": "\"cfb4c7397f34dc08ea0f2029613dc2e0df02a9e6cfb633d75ce513bf6eaa0457\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/pydantic/pydantic-ai/releases?per_page=10",
           "status": 200,
@@ -1065,8 +1040,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"f5a4264b4c63f107d04e4ea9d36677e05a90d1b17c61b012dec87161c9bad60c\"",
-          "lastModified": "Sat, 05 Dec 2026 13:20:29 GMT",
+          "etag": "\"ea3a270a280ab849b95ad00e6c82fa162aadc68821aa665a7f4fe6e031d1e237\"",
+          "lastModified": "Sun, 06 Dec 2026 07:06:32 GMT",
           "resolvedUrl": "https://api.github.com/repos/pydantic/pydantic-ai/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/pydantic/pydantic-ai/tags?per_page=10"
@@ -1093,9 +1068,9 @@
       "status": "ok"
     },
     "sebi-circulars": {
-      "contentHash": "ce1637d84ff767ede277f4090afcf39041f46618f3efab579d3b892d5acb1792",
+      "contentHash": "3186b3f7adf9209987b7ec64c72668b652f1df4a971846a24b6f5666074968c5",
       "entityId": "regulator-sebi",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html;charset=UTF-8",
@@ -1123,21 +1098,21 @@
       "status": "restricted"
     },
     "semantic-kernel-repo": {
-      "contentHash": "b7d34fa7f77d7b73ee9a8867749210d3334cb0841274fc0f4b21834682a0fa8c",
+      "contentHash": "a3500daf7cd6ace60209a56f10eba42bdb8a6835f9e5cc5cdad6c86fc3f21b39",
       "entityId": "runtime-semantic-kernel",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"feef7b3de2ba8c6932ffffc9e4a7d1b9b03acd180e8ac8f2589ef096da9eb893\"",
-          "lastModified": "Sat, 05 Dec 2026 17:30:08 GMT",
+          "etag": "\"7105872c5b463f8cf2aad0313c0e301447280d3ef2adc5f14137100dc7ef1392\"",
+          "lastModified": "Sun, 06 Dec 2026 05:56:47 GMT",
           "resolvedUrl": "https://api.github.com/repos/microsoft/semantic-kernel",
           "status": 200,
           "url": "https://api.github.com/repos/microsoft/semantic-kernel"
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"c53fbddc35305d49469a04e2485129b9e9173865be198aef72fd2d5a4b20cd1b\"",
+          "etag": "\"23e8162ec273fcaf54af516a806b258aaf853f9d04ac3c440aa74d08f4a3072e\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/microsoft/semantic-kernel/releases?per_page=10",
           "status": 200,
@@ -1145,8 +1120,8 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"dc665ee55bfcd43b8992c6785db79b9569b8456fcb6e506740716a9d50f11224\"",
-          "lastModified": "Sat, 05 Dec 2026 17:30:08 GMT",
+          "etag": "\"2b7b2567acf84d18e370453779fc67c5ac7a9c2d76cbefe41711d03d4987ced7\"",
+          "lastModified": "Sun, 06 Dec 2026 05:56:47 GMT",
           "resolvedUrl": "https://api.github.com/repos/microsoft/semantic-kernel/tags?per_page=10",
           "status": 200,
           "url": "https://api.github.com/repos/microsoft/semantic-kernel/tags?per_page=10"
@@ -1177,9 +1152,9 @@
       "status": "restricted"
     },
     "tch-rtp": {
-      "contentHash": "693577b4bb6d8aa5390a9618c91cc45f0ade27108ec1049d5210eb3f0c06085a",
+      "contentHash": "27b524b0ccb03b8343335c7eeff9f40dea07c50fb66e05a46320800afc6130c2",
       "entityId": "rail-rtp",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
@@ -1211,9 +1186,9 @@
       "status": "ok"
     },
     "visa-tap": {
-      "contentHash": "db60e911906234b1b193b2ae6b8de2400acd354ca4e4fdda45c925d548ae115d",
+      "contentHash": "49320b4a621848bc3f09a0b9bfb29165fdab3d6dfa0fb0057c329f8eb6809a64",
       "entityId": "protocol-visa-tap",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html;charset=utf-8",
@@ -1296,13 +1271,13 @@
       "status": "ok"
     },
     "x402-repo": {
-      "contentHash": "48759c48d0b5d4254b327340b1aa0efdfb3bd189198e51ed255b4f78bd528d78",
+      "contentHash": "9742eed5f18015cae7c271935887f1edddf02cdf0131824899ea3038579dd808",
       "entityId": "protocol-x402",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"ba4d735742a728e39e77a136ffc97fa6ec46ff97cb61209d11643731e5cf9ea8\"",
+          "etag": "\"d6ed768045d206212fc951132a915d6e3d929a571a7a5d3efcd7feb65e5b3860\"",
           "lastModified": "Thu, 03 Dec 2026 17:16:42 GMT",
           "resolvedUrl": "https://api.github.com/repos/coinbase/x402",
           "status": 200,
@@ -1310,7 +1285,7 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"6fc8d2129b87c93dda7920f9c30e3ca7c3b0affbfcb86d383e043a9328aeb156\"",
+          "etag": "\"de1c731afe39bebceaa02e42217a4f15e3606bfb867fd0b8fb9fea36211cb723\"",
           "lastModified": "",
           "resolvedUrl": "https://api.github.com/repos/coinbase/x402/releases?per_page=10",
           "status": 200,
@@ -1318,7 +1293,7 @@
         },
         {
           "contentType": "application/json; charset=utf-8",
-          "etag": "\"df0a573bb21fe2c5f321543123b47e8732ebde5f1fefe4fa88164b37a17cfc3b\"",
+          "etag": "\"aa67ef288caab70295c89203430dfba86afdf6ffe1d17faa77beaa3bca829571\"",
           "lastModified": "Thu, 03 Dec 2026 17:16:42 GMT",
           "resolvedUrl": "https://api.github.com/repos/coinbase/x402/tags?per_page=10",
           "status": 200,
@@ -1329,9 +1304,9 @@
       "status": "ok"
     },
     "xai-models": {
-      "contentHash": "266d3a3a922c6d73386c44bc38732f69b97745722b9fd9119f65a16d36a77c1e",
+      "contentHash": "619c88ab47a48026563649d25b2c8d626e0cbb07cf3c15ede44d3be1b039158c",
       "entityId": "provider-xai",
-      "observedAt": "2026-12-05T20:34:51Z",
+      "observedAt": "2026-12-06T07:40:40Z",
       "responses": [
         {
           "contentType": "text/html; charset=utf-8",
