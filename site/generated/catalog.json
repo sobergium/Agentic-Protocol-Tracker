@@ -1,11 +1,11 @@
 {
   "counts": {
-    "assessed": 64,
+    "assessed": 65,
     "domains": 11,
     "entities": 60,
-    "errors": 2,
+    "errors": 1,
     "restricted": 6,
-    "scanned": 58,
+    "scanned": 59,
     "sources": 66
   },
   "domains": [
@@ -32,7 +32,7 @@
       "sources": [
         {
           "canonicalUrl": "https://modelcontextprotocol.io/specification/latest",
-          "contentHash": "d01e14efe784f69411c2b2e49a74ecef3682a6419b4fdc9fea9819fa4c72a9e7",
+          "contentHash": "b66f4962907a6ab9629b4bcb148b38a24a2158d472e28f39562ad7d549d4273f",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "mcp-spec",
@@ -40,7 +40,7 @@
         },
         {
           "canonicalUrl": "https://github.com/modelcontextprotocol/modelcontextprotocol",
-          "contentHash": "6ed41bef59d4f4701996a9198b1cacc5f872fa3f980c62becced21cdb2ee1def",
+          "contentHash": "c91bb3d761a951ba4bf0b3b2128ffadf9d419366890e98bc88e9e2ac38152b9f",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "mcp-repo",
@@ -61,7 +61,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/a2aproject/A2A",
-          "contentHash": "0197d632cb4cb63477e0815ddc24663d022b5bfeb6cea956a42b5a1c831f6d23",
+          "contentHash": "0b6cb665ad27f72277a5a1290316b0a1c175f465e240000a8a8c5bce3c5ed3c6",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "a2a-repo",
@@ -82,7 +82,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/ag-ui-protocol/ag-ui",
-          "contentHash": "cf1ae48ed2608a70470310ebafbe6750269467f9c4e96ab1558d8cb4c11c156d",
+          "contentHash": "6f79809dd4e1b143a033e41d9cca5cee5e89dc9a51bd9aac3bff600d53e1aa6e",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "ag-ui-repo",
@@ -103,7 +103,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/agent-network-protocol/AgentNetworkProtocol",
-          "contentHash": "ede7aec61a14fd8c1f9ba819200b9b9dec02fecb63f403d02ccb50c077ef4c03",
+          "contentHash": "0a13812fe9cf7570f293a0087f1af3fab5ca7ba1cb79d35dbe0f874963a1c6aa",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "anp-repo",
@@ -124,7 +124,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.agenticcommerce.dev/",
-          "contentHash": "dd355bbeeef4c6f0015a6633b4f470c781736f1fafa4a8f7adbdc291950a0afd",
+          "contentHash": "13b8c98328c66f20ff31406a0c1ff774ad5d98301c82645345c13d43a31b906f",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "acp-commerce-spec",
@@ -167,7 +167,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/google-agentic-commerce/AP2",
-          "contentHash": "fe58ba379f3f2f308c33269db339651bbb29603efb7c678abbcebb939c52233b",
+          "contentHash": "0d90e98207e20f7ea71efd4453949bce5d6db137537235c29200c629a7950b0a",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "ap2-repo",
@@ -188,7 +188,7 @@
       "sources": [
         {
           "canonicalUrl": "https://docs.x402.org/",
-          "contentHash": "b55ede074efcd352d2e13bbc44766fffed7057bdc5138e6d0c1869192a8a050f",
+          "contentHash": "d7f73cfc6b587b9ad82825ec73cd90755e434a632ae4527ffd0c2e30f107d609",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "x402-docs",
@@ -196,7 +196,7 @@
         },
         {
           "canonicalUrl": "https://github.com/coinbase/x402",
-          "contentHash": "66d88babb8048e2442d7a4f950aa77e16c88e5f4046e0b884712746138dc8959",
+          "contentHash": "3006133b6e47c2f64034393d5ad4aa5774203a5d017f9fc727a260c6fc575416",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "x402-repo",
@@ -218,7 +218,7 @@
       "sources": [
         {
           "canonicalUrl": "https://developer.visa.com/capabilities/trusted-agent-protocol",
-          "contentHash": "7d187d84f16a7e36ef42a1046dfc44cf879a533c27bf6a0222ebf61570ef19a6",
+          "contentHash": "fc42acf13495a5b8c230682b30c07037b4867587a9ca035226a36788efc13bd4",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "visa-tap",
@@ -260,7 +260,7 @@
       "sources": [
         {
           "canonicalUrl": "https://datatracker.ietf.org/wg/oauth/documents/",
-          "contentHash": "bfbf37fce01d36d586a2d2fafee9539a0e47b2fe811f3391225467f8c1ba38d4",
+          "contentHash": "19cacafc6bb3cb27dc7718714376d9af6b1699a3e1743da946850ca43f8b9f86",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "ietf-oauth-documents",
@@ -282,7 +282,7 @@
       "sources": [
         {
           "canonicalUrl": "https://openid.net/wg/fapi/specifications/",
-          "contentHash": "7eda111bedda3c0d4cb523ae0ef0626d4da0c7787bd48911ce89b4d10bef6b44",
+          "contentHash": "6a301c06619ae0ed84eb7659770e7b678418a3082ea682ee1f3784858ee3a646",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "openid-fapi",
@@ -345,7 +345,7 @@
       "sources": [
         {
           "canonicalUrl": "https://fidoalliance.org/specifications/",
-          "contentHash": "f84fbbe083a8f06922e5cd3e082e3dd1cd314d5c6f035db2959ccfaaffbf67ee",
+          "contentHash": "e5c6e440f48a25f9324adc3a2864b627900254cbcb91e94ff339c29cdfb237b8",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "fido-specifications",
@@ -408,7 +408,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.emvco.com/emv-technologies/",
-          "contentHash": "42f40ba4aaa31d4c4046232334f63805fc66f5544b1236653014cca79b181637",
+          "contentHash": "2268756b73343297d6be9c25c74935b5cf0930831a47583d046f8a85470e5a3b",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "emvco-specifications",
@@ -513,7 +513,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.theclearinghouse.org/payment-systems/rtp",
-          "contentHash": "0a4ef98979388844bb93a6e28a46b6eb9cfdbca00bc8360b0e76f01b0103ee2e",
+          "contentHash": "872e15436788b44631777667fe947d7605301e5c77ede6f9afa238cdcd927b57",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "tch-rtp",
@@ -597,7 +597,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/ethereum/consensus-specs",
-          "contentHash": "a2459c6ffd1e1cb67ebd4f7221460a27fcd6c8d46e9549ed53d66bbe41bf07f4",
+          "contentHash": "a044d2d9073e08f57db20d9bd5289bebf0abc30fe099ea3bd1fa12210c14096e",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "ethereum-specs",
@@ -640,7 +640,7 @@
       "sources": [
         {
           "canonicalUrl": "https://developers.circle.com/stablecoins/",
-          "contentHash": "c7517c21d8491621dfec50233c8d1d48e8b03ed0baa54a51e91c39bc3ca86bc3",
+          "contentHash": "c70e1ad446b2b6f888aff01cf670e74334f537c5577f6f07a49677fc9217c373",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "circle-usdc",
@@ -662,7 +662,7 @@
       "sources": [
         {
           "canonicalUrl": "https://platform.openai.com/docs/models",
-          "contentHash": "f45208fa207d4b5bfc10dec0f59194a8fa1515da5f713025bc14a3e5b1ec9232",
+          "contentHash": "434a1852cc8030f46852b1afa7f5e9d63773dd33bd73edf662ff31df9910d348",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "openai-models",
@@ -670,7 +670,7 @@
         },
         {
           "canonicalUrl": "https://developers.openai.com/api/docs/changelog",
-          "contentHash": "b4831aae10ea6ca488065efd7474a086e382893ebdd6345e856e0507e96e15c5",
+          "contentHash": "c04150dae55a78a9f3ba66442319ed2ad3a41d4e4d934d8ab27ee93ac77e2b34",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "openai-release-notes",
@@ -692,7 +692,7 @@
       "sources": [
         {
           "canonicalUrl": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
-          "contentHash": "e802c0efd3b006b7a4a35d55d3bad005fbbb3d58b593fa433923680d1951333e",
+          "contentHash": "1ef279b3abad85a9aa8009028713ae390e63c54f4540f4d854c6b0e680d1bb29",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "anthropic-models",
@@ -700,7 +700,7 @@
         },
         {
           "canonicalUrl": "https://docs.anthropic.com/en/release-notes/overview",
-          "contentHash": "60d967c4dceb97f2bdd3577dbe22e0af542fe522b69c96b25ec56b2a1c7d9a59",
+          "contentHash": "46674f091eaa920b6b264fbed9c42e1f794901ffbbf44f702b85ffbb10e0c730",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "anthropic-release-notes",
@@ -722,7 +722,7 @@
       "sources": [
         {
           "canonicalUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/models",
-          "contentHash": "b920b1b2ecedcb47e568993cc697d83a6a7eae515d9c95962bff8b6a5a7a87f6",
+          "contentHash": "d1d3840aa0d93f6ac9fa8544a2e204dce01c2d480284f1e82c952ae9813a88b2",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "google-models",
@@ -730,7 +730,7 @@
         },
         {
           "canonicalUrl": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
-          "contentHash": "d216dd33fe8a33b6826ae4be0d321e5b69213f9426eb2504f588a056663e3987",
+          "contentHash": "0187fdd38e5a5bc8b7bea8d8fc714a78b5e53001d19fe7c10a354104186df1cb",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "google-release-notes",
@@ -751,7 +751,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/meta-llama/llama-models",
-          "contentHash": "7ed56fe5524eb47bed2ec8ce627863d6c1d5f911b653718917afcbca4124ee65",
+          "contentHash": "0b258ad142ee41b19060886dd6e4f9851ca5424d786f55fedad9d1e16f906c68",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "meta-llama",
@@ -772,7 +772,7 @@
       "sources": [
         {
           "canonicalUrl": "https://docs.mistral.ai/getting-started/models/models_overview/",
-          "contentHash": "5dd26faecf40f97d37f0ccdfd2603ae54a2b3d171fd8c1dd3ec98d9c20d37a19",
+          "contentHash": "ead254bc476928269bf8fba5e4b9eba946078044e82ed7c3fcb199cc0737e419",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "mistral-models",
@@ -780,7 +780,7 @@
         },
         {
           "canonicalUrl": "https://docs.mistral.ai/resources/changelogs/",
-          "contentHash": "a54d52e7ca1f062aefd9a2283061e59f818ebe63f21ccca30186c9a4360b51fd",
+          "contentHash": "b1284f98970f12004f58b007bd6e05973fa94d5f97f2510844c683ff639675ce",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "mistral-changelog",
@@ -801,7 +801,7 @@
       "sources": [
         {
           "canonicalUrl": "https://docs.cohere.com/docs/models",
-          "contentHash": "127bc42a4cdec0adc4023f2afa83bf510b31f614abf409b35ad17a8a402e0012",
+          "contentHash": "8461d6f0e9fd3e0ec6714e8456772ba416d25029b4a8fc28a18f4a941e2ec490",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "cohere-models",
@@ -822,7 +822,7 @@
       "sources": [
         {
           "canonicalUrl": "https://docs.x.ai/docs/models",
-          "contentHash": "c7fe6439b23ec2d3811998365d242cae639bd1416064699f4c8c5806ccce6766",
+          "contentHash": "8938a4e42cee4792d6b0f2dd924e614f3db8ff35fe335fb6f1a6ec3a96f36212",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "xai-models",
@@ -866,7 +866,7 @@
       "sources": [
         {
           "canonicalUrl": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/foundry-models-overview",
-          "contentHash": "66ff68085da02d9e8bbe2fdc8e998a24cd8096e4580d44a490bfffdcc28fcf2b",
+          "contentHash": "6d66973fd9fe07715af63d3719d79c65c897a48e549c7f3e1343dafe978e76c5",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "azure-model-catalog",
@@ -887,7 +887,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/openai/openai-agents-python",
-          "contentHash": "0b5ce43b58156d7f26cfbca588b376185d1bcf1217ad98f84fdd4b9eaec3b534",
+          "contentHash": "22ed47e8502940b5eb4b7548b0d8627b6772a103d75760b81139e7962cb95c8e",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "openai-agents-repo",
@@ -908,7 +908,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/google/adk-python",
-          "contentHash": "56a3b44f2c9febdc429fe8ac02db1133e194efe46dd2fe6709a0d8bdbbb9baab",
+          "contentHash": "8dd4640f57cbabfc1048f60bddd2e53afdfba7f74bce58c10025d4878f720410",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "google-adk-repo",
@@ -929,7 +929,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/microsoft/autogen",
-          "contentHash": "072a76ae9f814c2c7061321c0063980f7a5287d37d6677e84fc49f9852fe66d0",
+          "contentHash": "5017895346fcabcc91f5e69465eb67bb0865633730498865e28efa555602a4f9",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "autogen-repo",
@@ -950,7 +950,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/microsoft/semantic-kernel",
-          "contentHash": "3ccebaebb36d0bda546682d5fd018e865b70089334abb2c734446d81bfc2cd78",
+          "contentHash": "8999e74151eed1e9ca73b96affb9ce8eb6bded1dcaa0819e4b5b74902e94ad28",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "semantic-kernel-repo",
@@ -971,7 +971,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/langchain-ai/langgraph",
-          "contentHash": "1df3f8f94bf589eaf1a39c84a747b9f2ea050d538a4b8f0c4c99a7fea87633e0",
+          "contentHash": "6bfd4adb4e5a09478c1f8c2516faa66d5171704241e33e84740935e982f7df08",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "langgraph-repo",
@@ -992,7 +992,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/crewAIInc/crewAI",
-          "contentHash": "09075f070057f79dd5c074bf0b6ede720788047b54933a0fd843363811e94b3f",
+          "contentHash": "cefe7556ac0cb39781eb73cebb2f9e34701a85454cd21bda837cbaef0b5bb278",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "crewai-repo",
@@ -1013,7 +1013,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/pydantic/pydantic-ai",
-          "contentHash": "da465610d3276c29ce88c7809023dbf30f744a7678b97438f6bc08e3bf8daf12",
+          "contentHash": "eff2482c71bf6fc950bcea03f733f79bca41b14252ef117fdb41ecec43de812e",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "pydantic-ai-repo",
@@ -1034,7 +1034,7 @@
       "sources": [
         {
           "canonicalUrl": "https://github.com/run-llama/llama_index",
-          "contentHash": "70f8a127577f5fc2837185d78e697d3e6699ce9aee91bb2c8c1297b468825bad",
+          "contentHash": "444d6ef056fb75bc9df4a0d1349cf46bb21984d1e353e623a533d514b28eb57c",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "llamaindex-repo",
@@ -1078,7 +1078,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/artificial-intelligence-and-machine-learning/",
-          "contentHash": "e7c76a0fb56d0a4d07adedd20cbad544b97b784c58b3527c12ca1085a240681e",
+          "contentHash": "f498409f630353ae5920668f37e9ef48be15ddccf126d715b4cee356fb86685f",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "fsb-publications",
@@ -1100,7 +1100,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.iosco.org/publications/?subsection=public_reports",
-          "contentHash": "6fccc13cfcf5c359703681060abd7736b2f668b12a6e4dc99a3aeec56bed59b4",
+          "contentHash": "0ee772ea77d832964cdd46dd8acb7582bc625a393b243a74615c3cf247e65bf2",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "iosco-publications",
@@ -1144,7 +1144,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.federalreserve.gov/newsevents.htm",
-          "contentHash": "f97d4b5c82fe79524fed01183b170f14244a82b789a14c3db79619474d1d71c7",
+          "contentHash": "f6211a486fbefd990c48b6e7952e2b1296ad64d6907a6208e635eaac39bdfa4e",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "fed-innovation",
@@ -1210,7 +1210,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.eba.europa.eu/publications-and-media",
-          "contentHash": "a0bb57f37429c53b72c4b6f77c54caba1dbe152d45f81b0ae2c98d350fcd650d",
+          "contentHash": "b4b4d4c2b5363c64ad52f2bf09c2cbcf28837816c3b7f0c463def16769c366a4",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "eba-publications",
@@ -1232,7 +1232,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.fca.org.uk/firms/ai-financial-services",
-          "contentHash": "260869f6e0ca227c03ac5bc47e3798d89cfb3288d51793a704c4cde6b4f1abe6",
+          "contentHash": "121eff15c5a5adaea9391f0c32cb9d95f8d8d3f787c79a6c99ff4ec39811d932",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "fca-ai",
@@ -1254,9 +1254,9 @@
       "sources": [
         {
           "canonicalUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx",
-          "contentHash": null,
+          "contentHash": "7db3f7e87013996a249826bb4bf1290c53a4b9ae332daa45b43dbf490ea3cb7d",
           "reviewStatus": "unreviewed",
-          "scanStatus": "error",
+          "scanStatus": "ok",
           "sourceId": "rbi-notifications",
           "sourceType": "regulatory_publications"
         }
@@ -1276,7 +1276,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
-          "contentHash": "c77f202140bfbfe472cedcdda948cde67c30befc99352e3cab64523d455594d1",
+          "contentHash": "f64dc58270e70899651f81185236e2f8533d6566ba322b276cdb73792de0832a",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "sebi-circulars",
@@ -1298,7 +1298,7 @@
       "sources": [
         {
           "canonicalUrl": "https://www.mas.gov.sg/regulation",
-          "contentHash": "4aff8e94b9f54c51bbe0400259874644f850316ab570f1111f3929a12a77a39f",
+          "contentHash": "d5c38224e5aa20e355950438994e5315a8b9f0ae91fbaeed95ab640fe9d293ed",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "mas-regulation",
@@ -1319,7 +1319,7 @@
       "sources": [
         {
           "canonicalUrl": "https://export.arxiv.org/api/query?search_query=all%3Aagentic%20AND%20all%3Afinance&max_results=50",
-          "contentHash": "2367b3601133841b9b27b8abe7f3e8276bf27f3700053abe67c331568e79f8fb",
+          "contentHash": "82f573696bee8912e5ba3c5607a18bf7947326fe7b69a3253c2b8ea7607fbfc0",
           "reviewStatus": "unreviewed",
           "scanStatus": "ok",
           "sourceId": "arxiv-agentic-finance",
